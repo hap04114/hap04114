@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#2A1433"/>
+      <stop offset="1" stop-color="#0E0A12"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF69B4"/>
+      <stop offset="0.5" stop-color="#FFB3D9"/>
+      <stop offset="1" stop-color="#DA70D6"/>
+    </linearGradient>
+    <linearGradient id="hood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF7FC0"/>
+      <stop offset="1" stop-color="#C2449A"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="c"><circle cx="250" cy="250" r="250"/></clipPath>
+    <path id="heart" d="M0,-3 C-3,-9 -11,-5 -6.5,1.5 L0,8 L6.5,1.5 C11,-5 3,-9 0,-3Z"/>
+  </defs>
+  <style>
+    .star{fill:#FFD6EB;animation:tw 3s ease-in-out infinite}
+    @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+    .spin{animation:spin 18s linear infinite;transform-origin:250px 250px}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .eye{animation:blink 4.5s infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+    .earL{animation:twitch 6s ease-in-out infinite;transform-origin:190px 190px}
+    @keyframes twitch{0%,88%,100%{transform:rotate(0)}91%{transform:rotate(-8deg)}94%{transform:rotate(3deg)}}
+    .bob{animation:bob 4s ease-in-out infinite}
+    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    .shield{animation:pulse 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+    .float{animation:up 7s linear infinite;opacity:0}
+    @keyframes up{0%{transform:translateY(30px);opacity:0}20%{opacity:.9}100%{transform:translateY(-300px);opacity:0}}
+    .code{font:600 15px 'Fira Code',Consolas,monospace;fill:#DA70D6;opacity:.55}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.float{opacity:.6}}
+  </style>
+
+  <g clip-path="url(#c)">
+    <rect width="500" height="500" fill="url(#bg)"/>
+
+    <!-- stars -->
+    <circle class="star" cx="70" cy="90" r="2"/>
+    <circle class="star" cx="420" cy="80" r="1.6" style="animation-delay:.8s"/>
+    <circle class="star" cx="110" cy="200" r="1.3" style="animation-delay:1.6s"/>
+    <circle class="star" cx="400" cy="190" r="2" style="animation-delay:.4s"/>
+    <circle class="star" cx="250" cy="40" r="1.5" style="animation-delay:2.2s"/>
+    <circle class="star" cx="60" cy="330" r="1.4" style="animation-delay:1.1s"/>
+    <circle class="star" cx="450" cy="320" r="1.7" style="animation-delay:2.6s"/>
+
+    <!-- floating code bits -->
+    <text class="code" x="52" y="150">&lt;/&gt;</text>
+    <text class="code" x="398" y="140">{ }</text>
+    <text class="code" x="420" y="260">01</text>
+
+    <!-- floating hearts -->
+    <use href="#heart" class="float" x="90" y="470" fill="#FF69B4"/>
+    <use href="#heart" class="float" x="410" y="480" fill="#DA70D6" style="animation-delay:2.5s"/>
+    <use href="#heart" class="float" x="140" y="490" fill="#FFB3D9" style="animation-delay:4.5s"/>
+
+    <g transform="translate(0 -14)"><g class="bob">
+      <!-- hoodie body -->
+      <path d="M90 520 C95 420 160 372 250 372 C340 372 405 420 410 520 Z" fill="url(#hood)"/>
+      <path d="M205 378 Q250 415 295 378" fill="none" stroke="#FFD6EB" stroke-width="5" stroke-linecap="round"/>
+      <line x1="228" y1="398" x2="224" y2="412" stroke="#FFD6EB" stroke-width="3" stroke-linecap="round"/>
+      <line x1="272" y1="398" x2="276" y2="412" stroke="#FFD6EB" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- shield badge on chest -->
+      <g class="shield" filter="url(#glow)">
+        <path d="M250 406 L278 416 V436 C278 452 266 462 250 468 C234 462 222 452 222 436 V416 Z" fill="#1A0F1F" stroke="#FFD6EB" stroke-width="3"/>
+        <use href="#heart" x="250" y="436" fill="#FF69B4" transform="translate(250 436) scale(1.3) translate(-250 -436)"/>
+      </g>
+
+      <!-- ears -->
+      <g class="earL">
+        <path d="M148 225 L160 108 L238 170 Z" fill="#FFD6EB"/>
+        <path d="M165 200 L172 135 L218 172 Z" fill="#FF8FC7"/>
+      </g>
+      <path d="M352 225 L340 108 L262 170 Z" fill="#FFD6EB"/>
+      <path d="M335 200 L328 135 L282 172 Z" fill="#FF8FC7"/>
+
+      <!-- head -->
+      <ellipse cx="250" cy="268" rx="122" ry="106" fill="#FFE4F1"/>
+
+      <!-- headphones -->
+      <path d="M132 262 A118 125 0 0 1 368 262" fill="none" stroke="#DA70D6" stroke-width="13" stroke-linecap="round"/>
+      <rect x="112" y="236" width="34" height="62" rx="15" fill="#DA70D6"/>
+      <rect x="354" y="236" width="34" height="62" rx="15" fill="#DA70D6"/>
+      <rect x="120" y="248" width="18" height="38" rx="8" fill="#FF69B4"/>
+      <rect x="362" y="248" width="18" height="38" rx="8" fill="#FF69B4"/>
+
+      <!-- eyes -->
+      <g class="eye">
+        <ellipse cx="205" cy="268" rx="17" ry="21" fill="#2A1A2E"/>
+        <circle cx="211" cy="260" r="6" fill="#FFFFFF"/>
+        <circle cx="200" cy="276" r="3" fill="#FFB3D9"/>
+      </g>
+      <g class="eye">
+        <ellipse cx="295" cy="268" rx="17" ry="21" fill="#2A1A2E"/>
+        <circle cx="301" cy="260" r="6" fill="#FFFFFF"/>
+        <circle cx="290" cy="276" r="3" fill="#FFB3D9"/>
+      </g>
+
+      <!-- blush -->
+      <ellipse cx="172" cy="305" rx="18" ry="10" fill="#FF69B4" opacity=".45"/>
+      <ellipse cx="328" cy="305" rx="18" ry="10" fill="#FF69B4" opacity=".45"/>
+
+      <!-- nose + mouth -->
+      <path d="M243 295 Q250 290 257 295 L250 303 Z" fill="#FF69B4"/>
+      <path d="M232 312 Q241 322 250 312 Q259 322 268 312" fill="none" stroke="#2A1A2E" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- whiskers -->
+      <g stroke="#C9A3C4" stroke-width="2.2" stroke-linecap="round">
+        <line x1="150" y1="298" x2="112" y2="292"/>
+        <line x1="150" y1="310" x2="114" y2="314"/>
+        <line x1="350" y1="298" x2="388" y2="292"/>
+        <line x1="350" y1="310" x2="386" y2="314"/>
+      </g>
+    </g>
+
+    </g>
+    <!-- rotating dashed ring -->
+    <circle class="spin" cx="250" cy="250" r="238" fill="none" stroke="url(#ring)" stroke-width="5" stroke-dasharray="18 14" stroke-linecap="round" opacity=".85"/>
+  </g>
+</svg>

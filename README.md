@@ -6,6 +6,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/hap04114">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=FF69B4&center=true&vCenter=true&width=640&lines=hi%2C+i'm+Himani+%E2%99%A1;i+break+things+(ethically)+%F0%9F%9B%A1%EF%B8%8F;building+AI+that+is+secure+by+design;making+everything+pink+since+forever+%F0%9F%8C%B8" alt="typing intro" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/himani-patil70"><img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0E0A12" /></a>
   <a href="https://hap4114.github.io/Himanis_portfolio"><img src="https://img.shields.io/badge/Portfolio-DA70D6?style=for-the-badge&logo=safari&logoColor=white&labelColor=0E0A12" /></a>
   <a href="mailto:patil.himani@northeastern.edu"><img src="https://img.shields.io/badge/Email-FF8FC7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0E0A12" /></a>
@@ -19,6 +25,10 @@
   <img src="./assets/editor.svg" alt="VS Code window in the Anti-Gravity Pink theme showing a Python class describing Himani" width="100%" />
 </p>
 
+<p align="center">
+  <img src="./assets/terminal.svg" alt="Animated terminal: whoami, interests, a playful nmap scan and open-to co-ops, internships and collabs" width="100%" />
+</p>
+
 <img src="./assets/divider.svg" width="100%" />
 
 ## 💗 my VS Code theme: Anti-Gravity Pink
@@ -29,17 +39,26 @@
 
 Dark night mode with dreamy pink syntax, purple functions and classes, white variables, a full pink terminal and six shades of pink brackets. This whole page is dressed in it 🌸
 
+<details>
+<summary><b>💅 click to install it</b></summary>
+<br>
+
 ```bash
 code --install-extension hap4114.antigravity-pink
 ```
 
 Then press `Ctrl + K`, `Ctrl + T` and pick **Anti-Gravity Pink**.
 
+</details>
+
 ## 🎀 what i'm up to
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="30%" align="center" valign="middle">
+  <img src="./assets/avatar.svg" alt="Animated pink cat avatar with headphones and a heart shield" width="200" />
+</td>
+<td width="35%" valign="top">
 
 **🔭 building**
 - 🛡️ AI-powered security tools
@@ -47,7 +66,7 @@ Then press `Ctrl + K`, `Ctrl + T` and pick **Anti-Gravity Pink**.
 - 🗃️ LLM apps with FAISS / Chroma + LangChain
 
 </td>
-<td width="50%" valign="top">
+<td width="35%" valign="top">
 
 **🌱 learning**
 - Securing AI & LLM applications
@@ -148,6 +167,38 @@ Sign language recognition with computer vision and deep learning.
 </tr>
 </table>
 
+## 🎮 click around
+
+<details>
+<summary><b>🍓 fun facts about me</b></summary>
+<br>
+
+- I made my own VS Code theme because no theme was pink enough 💗
+- I built a 3D globe that lights up with cyber attacks around the world 🌍
+- I fine-tuned a 7B-parameter LLM to write ad copy 🧠
+- Accessibility matters to me: sign language recognition and step-free transit routing 🤟🚇
+- Everything I own is some shade of `#FF69B4`
+
+</details>
+
+<details>
+<summary><b>🛡️ what i care about in security</b></summary>
+<br>
+
+- Making LLM apps hard to prompt-inject and jailbreak
+- Secure-by-default design instead of patching later
+- Using AI to find bugs before attackers do
+
+</details>
+
+<details>
+<summary><b>☕ let's talk about</b></summary>
+<br>
+
+AI security, RAG pipelines, CTFs, accessibility tech, VS Code theming, or anything pink.
+
+</details>
+
 ## 📊 stats
 
 <p align="center">
@@ -161,6 +212,10 @@ Sign language recognition with computer vision and deep learning.
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=hap04114&bg_color=0E0A12&color=FFB3D9&line=FF69B4&point=DA70D6&area=true&area_color=FF69B4&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hap04114/hap04114/output/snake-pink.svg" alt="Pink snake eating my contribution graph" width="100%" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" />
