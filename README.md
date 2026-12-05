@@ -57,7 +57,7 @@ Then press `Ctrl + K`, `Ctrl + T` and pick **Anti-Gravity Pink**.
 <table>
 <tr>
 <td width="30%" align="center" valign="middle">
-  <img src="./assets/avatar.svg" alt="Animated illustration of Himani from behind with curly hair, pink headphones and a bow, coding at a cozy pink desk" width="240" />
+  <img src="./assets/avatar.svg" alt="Animated anime-style portrait of Himani with dark curly hair, pink headphones and a bow" width="240" />
 </td>
 <td width="35%" valign="top">
 
@@ -207,8 +207,7 @@ AI security, RAG pipelines, CTFs, accessibility tech, VS Code theming, or anythi
 ## 📊 stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hap04114&show_icons=true&hide_border=true&bg_color=0E0A12&title_color=FF69B4&icon_color=DA70D6&text_color=FFFFFF&ring_color=FF69B4" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hap04114&layout=compact&hide_border=true&bg_color=0E0A12&title_color=FF69B4&text_color=FFFFFF" />
+  <img src="https://raw.githubusercontent.com/hap04114/hap04114/output/stats.svg" alt="Himani's GitHub stats and top languages" width="100%" />
 </p>
 
 <p align="center">
@@ -216,7 +215,7 @@ AI security, RAG pipelines, CTFs, accessibility tech, VS Code theming, or anythi
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hap04114&bg_color=0E0A12&color=FFB3D9&line=FF69B4&point=DA70D6&area=true&area_color=FF69B4&hide_border=true" />
+  <img src="https://raw.githubusercontent.com/hap04114/hap04114/output/activity.svg" alt="Contribution activity over the last 31 days" width="100%" />
 </p>
 
 <p align="center">
