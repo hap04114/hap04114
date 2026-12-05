@@ -15,6 +15,7 @@
   <a href="https://www.linkedin.com/in/himani-patil70"><img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0E0A12" /></a>
   <a href="https://hap4114.github.io/Himanis_portfolio"><img src="https://img.shields.io/badge/Portfolio-DA70D6?style=for-the-badge&logo=safari&logoColor=white&labelColor=0E0A12" /></a>
   <a href="mailto:patil.himani@northeastern.edu"><img src="https://img.shields.io/badge/Email-FF8FC7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0E0A12" /></a>
+  <a href="https://huggingface.co/Hap4114"><img src="https://img.shields.io/badge/Hugging%20Face-Hap4114-FFB3D9?style=for-the-badge&logo=huggingface&logoColor=FFD21E&labelColor=0E0A12" /></a>
   <a href="https://github.com/hap4114"><img src="https://img.shields.io/badge/Old%20Account-hap4114-FF69B4?style=for-the-badge&logo=github&logoColor=FF69B4&labelColor=0E0A12" /></a>
   <img src="https://komarev.com/ghpvc/?username=hap04114&label=Visitors&color=DA70D6&style=for-the-badge&labelColor=0E0A12" />
 </p>
