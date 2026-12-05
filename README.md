@@ -56,7 +56,7 @@ Then press `Ctrl + K`, `Ctrl + T` and pick **Anti-Gravity Pink**.
 <table>
 <tr>
 <td width="30%" align="center" valign="middle">
-  <img src="./assets/avatar.svg" alt="Animated pink cat avatar with headphones and a heart shield" width="200" />
+  <img src="./assets/avatar.svg" alt="Animated illustration of Himani from behind with curly hair, pink headphones and a bow, coding at a cozy pink desk" width="240" />
 </td>
 <td width="35%" valign="top">
 
@@ -76,6 +76,10 @@ Then press `Ctrl + K`, `Ctrl + T` and pick **Anti-Gravity Pink**.
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <img src="./assets/nowplaying.svg" alt="Now playing: lo-fi beats to hack to, with a spinning record and bouncing equalizer" width="560" />
+</p>
 
 ## 🧸 my toolbox
 
@@ -219,6 +223,10 @@ AI security, RAG pipelines, CTFs, accessibility tech, VS Code theming, or anythi
 </p>
 
 <img src="./assets/divider.svg" width="100%" />
+
+<p align="center">
+  <img src="./assets/kitty.svg" alt="Animated pink cat mascot with headphones" width="130" />
+</p>
 
 <p align="center"><i>open to co-ops, internships, collabs and cool AI / security projects 💗</i></p>
 
