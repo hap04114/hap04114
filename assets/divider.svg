@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 40" width="1000" height="40">
+  <defs><path id="h" d="M0,-3 C-3,-9 -11,-5 -6.5,1.5 L0,8 L6.5,1.5 C11,-5 3,-9 0,-3Z"/></defs>
+  <style>
+    .h{animation:p 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes p{0%,100%{transform:scale(.7);opacity:.45}50%{transform:scale(1.15);opacity:1}}
+    @media (prefers-reduced-motion:reduce){.h{animation:none}}
+  </style>
+  <line x1="40" y1="20" x2="420" y2="20" stroke="#FF69B4" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+  <line x1="580" y1="20" x2="960" y2="20" stroke="#FF69B4" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+  <use href="#h" class="h" x="460" y="18" fill="#DA70D6"/>
+  <use href="#h" class="h" x="500" y="18" fill="#FF69B4" style="animation-delay:.3s"/>
+  <use href="#h" class="h" x="540" y="18" fill="#FFB3D9" style="animation-delay:.6s"/>
+</svg>
